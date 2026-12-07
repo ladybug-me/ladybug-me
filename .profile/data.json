@@ -1,5 +1,5 @@
 {
- "key": "dfa43265",
+ "key": "2f1f4e6c",
  "stars": 186,
  "contributions": 1904,
  "repos": 10,
@@ -137,7 +137,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1166,
+   "stars": 1170,
    "language": "QML",
    "topics": [
     "caelestia",
