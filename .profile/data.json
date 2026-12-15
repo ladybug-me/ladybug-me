@@ -1,8 +1,8 @@
 {
- "key": "50080f52",
- "stars": 190,
- "contributions": 2193,
- "repos": 10,
+ "key": "b10b0d94",
+ "stars": 192,
+ "contributions": 2203,
+ "repos": 11,
  "followers": 48,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Python",
-   644421
+   679606
   ],
   [
    "JavaScript",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 17,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 53
  },
  "pins": [
@@ -137,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1197,
+   "stars": 1204,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -156,7 +160,7 @@
    "url": "https://github.com/ladybug-me/end-4dots-kde",
    "text": "dots-hyprland ported to KDE plasma 6",
    "fork": false,
-   "stars": 138,
+   "stars": 140,
    "language": "QML",
    "topics": []
   },
@@ -213,7 +217,7 @@
    "url": "https://github.com/ladybug-me/end-4dots-kde",
    "text": "dots-hyprland ported to KDE plasma 6",
    "fork": false,
-   "stars": 138,
+   "stars": 140,
    "language": "QML",
    "topics": []
   },
@@ -260,6 +264,15 @@
    "text": "a fashion designer, outfit selector for various occasions.",
    "fork": false,
    "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "BACSE205",
+   "url": "https://github.com/ladybug-me/BACSE205",
+   "text": "Holds all projects for AI ML course",
+   "fork": false,
+   "stars": 0,
    "language": "Python",
    "topics": []
   },
