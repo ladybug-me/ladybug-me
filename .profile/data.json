@@ -1,7 +1,7 @@
 {
- "key": "28b9267b",
- "stars": 192,
- "contributions": 2217,
+ "key": "36ad2223",
+ "stars": 194,
+ "contributions": 2383,
  "repos": 12,
  "followers": 48,
  "languages": [
@@ -31,47 +31,10 @@
   ],
   [
    "HTML",
-   34035
+   34975
   ]
  ],
  "days": [
-  [
-   {
-    "c": 2,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 6,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 34,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 23,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 38,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 19,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 4,
@@ -89,7 +52,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 10,
     "day": 9,
     "today": false
    },
@@ -104,52 +67,77 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 43,
     "day": 12,
     "today": false
    }
   ],
   [
    {
-    "c": 6,
+    "c": 46,
     "day": 13,
     "today": false
    },
    {
-    "c": 17,
+    "c": 25,
     "day": 14,
     "today": false
    },
    {
-    "c": 8,
+    "c": 20,
     "day": 15,
     "today": false
    },
    {
-    "c": 7,
+    "c": 17,
     "day": 16,
     "today": false
    },
    {
-    "c": 1,
+    "c": 6,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 32,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 18,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
+   null,
+   null,
+   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 9,
   "longest": 53
  },
  "pins": [
   {
    "name": "caelestia",
    "url": "https://github.com/caelestia-kde/caelestia",
-   "text": "Caelestia ported to KDE Plasma 6",
+   "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1209,
+   "stars": 1218,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -160,7 +148,8 @@
     "qt6",
     "quickshell",
     "wayland",
-    "rice"
+    "rice",
+    "shell"
    ]
   },
   {
@@ -177,7 +166,7 @@
    "url": "https://github.com/ladybug-me/wallpaper-collection",
    "text": "A collection of wallpapers that pair well with my KDE Plasma and Quickshell setup.",
    "fork": false,
-   "stars": 48,
+   "stars": 49,
    "language": null,
    "topics": []
   },
@@ -234,7 +223,7 @@
    "url": "https://github.com/ladybug-me/wallpaper-collection",
    "text": "A collection of wallpapers that pair well with my KDE Plasma and Quickshell setup.",
    "fork": false,
-   "stars": 48,
+   "stars": 49,
    "language": null,
    "topics": []
   },
@@ -256,6 +245,15 @@
     "vite",
     "3d-website"
    ]
+  },
+  {
+   "name": "ladybug-me",
+   "url": "https://github.com/ladybug-me/ladybug-me",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
   },
   {
    "name": "RAN-Diagnostics-RAG",
@@ -291,15 +289,6 @@
    "fork": false,
    "stars": 0,
    "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "ladybug-me",
-   "url": "https://github.com/ladybug-me/ladybug-me",
-   "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   },
   {
