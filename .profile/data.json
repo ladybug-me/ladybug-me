@@ -1,9 +1,9 @@
 {
- "key": "65b868db",
+ "key": "d89fea1b",
  "stars": 194,
  "contributions": 2384,
  "repos": 12,
- "followers": 48,
+ "followers": 49,
  "languages": [
   [
    "QML",
@@ -118,9 +118,13 @@
    {
     "c": 1,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -137,7 +141,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1220,
+   "stars": 1222,
    "language": "QML",
    "topics": [
     "caelestia",
