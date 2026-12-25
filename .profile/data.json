@@ -1,7 +1,7 @@
 {
- "key": "3adc9603",
- "stars": 195,
- "contributions": 2427,
+ "key": "ea6bfa81",
+ "stars": 194,
+ "contributions": 2429,
  "repos": 11,
  "followers": 49,
  "languages": [
@@ -136,7 +136,7 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 11,
     "day": 25,
     "today": true
    },
@@ -153,7 +153,7 @@
    "url": "https://github.com/caelestia-kde/caelestia",
    "text": "Caelestia shell ported to KDE Plasma 6",
    "fork": false,
-   "stars": 1242,
+   "stars": 1241,
    "language": "QML",
    "topics": [
     "caelestia",
@@ -173,7 +173,7 @@
    "url": "https://github.com/ladybug-me/end-4dots-kde",
    "text": "dots-hyprland ported to KDE plasma 6",
    "fork": false,
-   "stars": 141,
+   "stars": 140,
    "language": "QML",
    "topics": []
   },
@@ -230,7 +230,7 @@
    "url": "https://github.com/ladybug-me/end-4dots-kde",
    "text": "dots-hyprland ported to KDE plasma 6",
    "fork": false,
-   "stars": 141,
+   "stars": 140,
    "language": "QML",
    "topics": []
   },
