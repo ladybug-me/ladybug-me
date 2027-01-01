@@ -1,5 +1,5 @@
 {
- "key": "ddea9168",
+ "key": "2f7db1e8",
  "stars": 195,
  "contributions": 2617,
  "repos": 11,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 19,
+  "current": 0,
   "longest": 53
  },
  "pins": [
